@@ -42,7 +42,7 @@ window.siteReady = (async () => {
     s.innerHTML = `<div class="card"><h2>The Daily Engineer · 番批</h2><p>Choose your reading</p>
       <a class="splash-btn" href="${U('index.html')}" data-lang="en">Enter Front Page</a>
       <a class="splash-btn" href="${U('qiaopi.html')}" data-lang="zh">進入中文版</a>
-      <a class="splash-btn" href="${U(cfg.pdf)}" target="_blank" rel="noopener">Link to CV ↗</a>
+      <a class="splash-btn" href="${U(cfg.pdf)}" target="_blank" rel="noopener">Link to Resume ↗</a>
       <div class="social-links">${links}</div></div>`;
     s.querySelectorAll('.splash-btn').forEach(a => a.onclick = e => {
       sessionStorage.splash = 1;
